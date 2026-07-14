@@ -78,6 +78,3 @@ jobs:
 
           git commit -m "[ci-bot] weekly trend: ${STOCK_DATE}" || echo "No changes"
           git push -u origin main
-
-          git checkout -B trend-${STOCK_DATE}
-          git push -u origin trend-${STOCK_DATE}
