@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
   workflow_run:
-    workflows: ["update_lowvol"]
+    workflows: ["update_trend1000"]
     types:
       - completed
 
