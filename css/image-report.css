@@ -8,12 +8,17 @@
 }
 
 .image-report {
+    --image-section-gap: 80px;
     display: flex;
     flex-direction: column;
     gap: 32px;
     /* gap: vertical */
     width: min(100%, 1200px);
     margin: 0 auto;
+}
+
+.image-report__spacer {
+    height: var(--image-section-gap);
 }
 
 .image-report>img {

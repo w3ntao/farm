@@ -97,8 +97,9 @@ function renderAnsi(text, themeName) {
     return html;
 }
 
-function fetchLatestBlueStocksText(stockFilePath, siteRoot) {
-    return fetch(new URL(stockFilePath, siteRoot))
+function fetchStockText(stockFilePath) {
+    const reportRoot = "https://raw.githubusercontent.com/w3ntao/farm-text/main/";
+    return fetch(new URL(stockFilePath, reportRoot))
         .then(r => {
             if (!r.ok) {
                 throw new Error("failed to load stock content");
@@ -111,9 +112,8 @@ function fetchLatestBlueStocksText(stockFilePath, siteRoot) {
 const appScript = document.currentScript;
 const stockFilePath = appScript.dataset.stockFilePath;
 const ansiTheme = appScript.dataset.ansiTheme;
-const siteRoot = new URL("../", appScript.src);
 
-fetchLatestBlueStocksText(stockFilePath, siteRoot)
+fetchStockText(stockFilePath)
     .then(text => {
         const processed = preprocessStrike(text);
         const finalHtml = renderAnsi(processed, ansiTheme);
