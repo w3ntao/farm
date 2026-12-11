@@ -76,6 +76,10 @@ http://localhost:8000
             list-style: none;
         }
 
+        .nav-spacer {
+            height: 56px;
+        }
+
         .nav-row {
             display: grid;
             grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -132,6 +136,10 @@ http://localhost:8000
                 padding: 15px 8px;
                 font-size: 0.85rem;
             }
+
+            .nav-spacer {
+                height: 13px;
+            }
         }
     </style>
 </head>
@@ -144,6 +152,9 @@ http://localhost:8000
     <main>
         <nav aria-label="子页面导航">
             <ul class="nav-list">
+
+                <li class="nav-spacer" aria-hidden="true"></li>
+
                 <li>
                     <ul class="nav-row">
                         <li><a href="temperature/index.html">Temperature</a></li>
@@ -153,18 +164,32 @@ http://localhost:8000
 
                 <li>
                     <ul class="nav-row">
+                        <li><a href="dividend_infra/index.html">Dividend Infra</a></li>
+                        <li><a href="dividend/index.html">Dividend</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-spacer" aria-hidden="true"></li>
+
+                <li>
+                    <ul class="nav-row">
+                        <li><a href="back_dividend/index.html">Trace Dividend Infra</a></li>
+                        <li><a href="back_volatility/index.html">Trace Volatility</a></li>
+                        <li><a href="back_rotate/index.html">Trace Rotate</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-spacer" aria-hidden="true"></li>
+
+                <li>
+                    <ul class="nav-row">
                         <li><a href="lowvol/index.html">Low Vol</a></li>
                         <li><a href="lowpe/index.html">Low PE</a></li>
                         <li><a href="lowpe_tech/index.html">Low PE Tech</a></li>
                     </ul>
                 </li>
 
-                <li>
-                    <ul class="nav-row">
-                        <li><a href="dividend/index.html">Dividend</a></li>
-                        <li><a href="dividend_infra/index.html">Dividend Infra</a></li>
-                    </ul>
-                </li>
+                <li class="nav-spacer" aria-hidden="true"></li>
 
                 <li>
                     <ul class="nav-row">
@@ -181,14 +206,6 @@ http://localhost:8000
                         <li><a href="bottom500/index.html">Bottom 500</a></li>
                         <li><a href="bottom1000/index.html">Bottom 1000</a></li>
                         <li><a href="bottom2000/index.html">Bottom 2000</a></li>
-                    </ul>
-                </li>
-
-                <li>
-                    <ul class="nav-row">
-                        <li><a href="back_dividend/index.html">Trace Dividend Infra</a></li>
-                        <li><a href="back_volatility/index.html">Trace Volatility</a></li>
-                        <li><a href="back_rotate/index.html">Trace Rotate</a></li>
                     </ul>
                 </li>
 
